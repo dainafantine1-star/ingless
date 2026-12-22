@@ -1,1 +1,7 @@
-{"name":"joaquim-bispo","private":true,"scripts":{"build":"node build.mjs"}}
+{
+  "name": "ingles-para-enfermagem",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs"
+  }
+}

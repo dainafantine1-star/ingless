@@ -955,3 +955,31 @@ html { scroll-padding-bottom: calc(98px + env(safe-area-inset-bottom, 0px)); }
   .ice-hero-copy h1 { margin-inline: auto; max-width: 15ch; }
   .ice-hero .jb-class-note { margin-inline: auto; }
 }
+
+/* Reuse the study-sheet artwork in image positions while a profile photo is unavailable. */
+.ie-hero-panel {
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+.ie-hero-panel::after { content: none; }
+.ie-hero-panel .ice-collage { width: min(100%, 470px); }
+.ie-hero-panel .study-sheet strong span { font: inherit; }
+.ie-offer-art { min-height: 155px; padding: 24px; }
+.ie-offer-art span { color: var(--peach); font: 600 var(--title-small)/1.2 var(--display); }
+.ie-profile-panel {
+  display: grid;
+  place-items: center;
+  margin: 0;
+  padding: 26px;
+  background: var(--cocoa);
+  color: var(--paper);
+  text-align: center;
+}
+.ie-profile-panel strong { font: 620 var(--title-section)/1.05 var(--display); }
+@media (max-width: 700px) {
+  .ie-hero-panel { height: auto; padding: 12px 20px 24px; }
+  .ie-hero-panel .ice-collage { height: clamp(300px, 86vw, 420px); }
+  .ie-profile-panel { min-height: 325px; }
+}
+.ice-hero-copy h1 { max-width: 16ch; text-wrap: balance; }
